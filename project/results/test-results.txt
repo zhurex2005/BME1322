@@ -1,0 +1,11 @@
+test_audit_detects_missing_column_omission (__main__.AgentTests.test_audit_detects_missing_column_omission) ... ok
+test_audit_rejects_wrong_observation (__main__.AgentTests.test_audit_rejects_wrong_observation) ... ok
+test_clean_log (__main__.AgentTests.test_clean_log) ... ok
+test_csv_missing_and_non_numeric (__main__.AgentTests.test_csv_missing_and_non_numeric) ... ok
+test_feedback_preserves_source (__main__.AgentTests.test_feedback_preserves_source) ... ok
+test_log_schema_and_types (__main__.AgentTests.test_log_schema_and_types) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.047s
+
+OK

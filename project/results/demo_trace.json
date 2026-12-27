@@ -1,0 +1,38 @@
+[
+  {
+    "message": "[1/5] 读取完成：30 行 × 14 列；识别模式 heart"
+  },
+  {
+    "message": "[2/5] 质检完成：8 项，分类 {'unit': 2, 'missing': 4, 'anomaly': 2}",
+    "counts": {
+      "unit": 2,
+      "missing": 4,
+      "anomaly": 2
+    }
+  },
+  {
+    "message": "[3/5] 图表阶段：quality.png, data_overview.png"
+  },
+  {
+    "message": "[4/5] 生成紧凑报告初稿，每类最多显示 3 条证据"
+  },
+  {
+    "message": "[5/5] 第 1 次自检：未通过",
+    "errors": [
+      "紧凑报告缺少 1 条行列证据：21:fbs:missing"
+    ]
+  },
+  {
+    "message": "  紧凑报告缺少 1 条行列证据：21:fbs:missing"
+  },
+  {
+    "message": "反馈修正：根据已保存的检测状态重建完整报告，再次核对坐标与观测值。"
+  },
+  {
+    "message": "第 2 次自检：通过",
+    "errors": []
+  },
+  {
+    "message": "完成：最终报告自检通过（2 次）。 输出目录：.work\\demo"
+  }
+]
