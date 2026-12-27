@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-label="实验数据质检与整理助手系统架构图">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#374151"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="700" fill="#ffffff"/>
+  <text x="600" y="42" text-anchor="middle" font-size="26" font-weight="700" fill="#111827" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">实验数据质检与整理助手：系统架构</text>
+  <text x="600" y="68" text-anchor="middle" font-size="14" fill="#6b7280" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">BME1322 Final Project · 方向 3「实验数据整理」</text>
+
+  <!-- Input -->
+  <rect x="40" y="100" width="220" height="84" rx="12" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="150" y="134" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2937" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">输入</text>
+  <text x="150" y="161" text-anchor="middle" font-size="13" fill="#374151" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">原始 CSV / 实验日志</text>
+
+  <line x1="260" y1="142" x2="324" y2="142" stroke="#374151" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Controller -->
+  <rect x="330" y="100" width="260" height="84" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="460" y="134" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2937" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">Agent 控制器</text>
+  <text x="460" y="161" text-anchor="middle" font-size="13" fill="#374151" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">循环调度 · 中间状态管理</text>
+
+  <!-- Controller to step 1 -->
+  <path d="M400 184 L400 215 L150 215 L150 250" fill="none" stroke="#374151" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="280" y="207" text-anchor="middle" font-size="12" fill="#4b5563" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">调度 5 步闭环</text>
+
+  <!-- Step 1 -->
+  <rect x="40" y="255" width="210" height="86" rx="12" fill="#f9fafb" stroke="#6b7280" stroke-width="2"/>
+  <text x="145" y="289" text-anchor="middle" font-size="15" font-weight="700" fill="#111827" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">① 读取与字段解析</text>
+  <text x="145" y="314" text-anchor="middle" font-size="12" fill="#4b5563" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">识别输入模式 · 读取字段</text>
+
+  <line x1="250" y1="298" x2="266" y2="298" stroke="#374151" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 2 -->
+  <rect x="270" y="255" width="210" height="86" rx="12" fill="#f9fafb" stroke="#6b7280" stroke-width="2"/>
+  <text x="375" y="289" text-anchor="middle" font-size="15" font-weight="700" fill="#111827" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">②a 缺失检查</text>
+  <text x="375" y="314" text-anchor="middle" font-size="12" fill="#4b5563" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">缺失标记 · 必需字段</text>
+
+  <line x1="480" y1="298" x2="496" y2="298" stroke="#374151" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 3 -->
+  <rect x="500" y="255" width="210" height="86" rx="12" fill="#f9fafb" stroke="#6b7280" stroke-width="2"/>
+  <text x="605" y="289" text-anchor="middle" font-size="15" font-weight="700" fill="#111827" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">②b 异常与单位检查</text>
+  <text x="605" y="314" text-anchor="middle" font-size="12" fill="#4b5563" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">编码约束 · IQR · 单位提示</text>
+
+  <line x1="710" y1="298" x2="726" y2="298" stroke="#374151" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 4 -->
+  <rect x="730" y="255" width="210" height="86" rx="12" fill="#f9fafb" stroke="#6b7280" stroke-width="2"/>
+  <text x="835" y="289" text-anchor="middle" font-size="15" font-weight="700" fill="#111827" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">③ 图表生成</text>
+  <text x="835" y="314" text-anchor="middle" font-size="12" fill="#4b5563" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">缺失统计 · 分布 · 曲线</text>
+
+  <line x1="940" y1="298" x2="956" y2="298" stroke="#374151" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 5 -->
+  <rect x="960" y="255" width="200" height="86" rx="12" fill="#f9fafb" stroke="#6b7280" stroke-width="2"/>
+  <text x="1060" y="289" text-anchor="middle" font-size="15" font-weight="700" fill="#111827" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">④ 报告生成</text>
+  <text x="1060" y="314" text-anchor="middle" font-size="12" fill="#4b5563" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">结论 + 行列引用</text>
+
+  <!-- Step 5 to self-check -->
+  <line x1="1060" y1="341" x2="1060" y2="394" stroke="#374151" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Self-check -->
+  <rect x="960" y="400" width="200" height="84" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+  <text x="1060" y="434" text-anchor="middle" font-size="15" font-weight="700" fill="#111827" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">⑤ 自检器</text>
+  <text x="1060" y="458" text-anchor="middle" font-size="12" fill="#4b5563" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">核对坐标、值和覆盖率</text>
+
+  <!-- Feedback: rebuild the full report from finding state -->
+  <path d="M960 442 L900 442 L900 375 L1010 375 L1010 345" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="775" y="434" text-anchor="middle" font-size="12" fill="#b45309" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">不通过：依据状态重建完整报告</text>
+
+  <!-- Pass to output -->
+  <path d="M1060 484 L1060 515 L600 515 L600 554" fill="none" stroke="#374151" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="820" y="507" text-anchor="middle" font-size="12" fill="#374151" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">通过</text>
+
+  <!-- Output -->
+  <rect x="420" y="560" width="360" height="80" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="600" y="594" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2937" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">结果输出</text>
+  <text x="600" y="620" text-anchor="middle" font-size="13" fill="#374151" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">HTML / Markdown · JSON · 图表</text>
+
+  <!-- Baseline -->
+  <rect x="40" y="560" width="320" height="80" rx="12" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="200" y="592" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2937" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">基线</text>
+  <text x="200" y="618" text-anchor="middle" font-size="13" fill="#374151" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">单次脚本：仅检查缺失（无自检）</text>
+  <line x1="360" y1="600" x2="414" y2="600" stroke="#374151" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <text x="600" y="682" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">中间状态落盘 JSON；工具：文件读取 / 数值计算 / 绘图；随机种子 1322</text>
+</svg>
+
