@@ -1,0 +1,19 @@
+# data (shared by the whole class, do not commit)
+dermamnist_28.npz
+*.npz
+
+# checkpoints and per-epoch logs (single checkpoints are 3-8 MB)
+runs/
+logs/
+bench/
+
+# python
+__pycache__/
+*.pyc
+.venv*/
+
+# scratch files used while building the report (templates, probes, helper scripts)
+_*
+queues/
+
+torchinductor_*/

@@ -1,0 +1,9 @@
+# Assignment 5 -- CPU-only CPU pinned on purpose: the whole assignment must run on a
+# laptop without a GPU (the reference protocol sets torch.amp off on CPU anyway).
+torch==2.14.1
+torchvision==0.29.1
+scikit-learn==1.9.1
+numpy==2.4.1
+matplotlib==3.10.8
+scipy==1.17.0
+pillow==12.1.0
